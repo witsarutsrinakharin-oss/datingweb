@@ -1,0 +1,155 @@
+{
+  "auth": {
+    "login": "เข้าสู่ระบบ",
+    "register": "สร้างบัญชี",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "fullName": "ชื่อ-นามสกุล",
+    "nickname": "ชื่อเล่น",
+    "gender": "เพศ",
+    "interestedIn": "สนใจ",
+    "birthDate": "วันเกิด",
+    "forgotPassword": "ลืมรหัสผ่าน?",
+    "rememberMe": "จดจำฉัน",
+    "noAccount": "ยังไม่มีบัญชี?",
+    "hasAccount": "มีบัญชีอยู่แล้ว?",
+    "signUp": "สมัครสมาชิก",
+    "signIn": "เข้าสู่ระบบ",
+    "orContinueWith": "หรือเข้าสู่ระบบด้วย",
+    "google": "เข้าสู่ระบบด้วย Google",
+    "facebook": "เข้าสู่ระบบด้วย Facebook",
+    "terms": "ฉันยอมรับข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัว",
+    "genderOptions": {
+      "male": "ชาย",
+      "female": "หญิง",
+      "non_binary": "นอนไบนารี",
+      "other": "อื่นๆ"
+    },
+    "interestedInOptions": {
+      "male": "ผู้ชาย",
+      "female": "ผู้หญิง",
+      "everyone": "ทุกเพศ"
+    }
+  },
+  "nav": {
+    "discover": "ค้นพบ",
+    "nearby": "ใกล้ฉัน",
+    "messages": "ข้อความ",
+    "globalChat": "แชทสาธารณะ",
+    "notifications": "การแจ้งเตือน",
+    "profile": "โปรไฟล์",
+    "settings": "การตั้งค่า",
+    "logout": "ออกจากระบบ"
+  },
+  "location": {
+    "permissionTitle": "ค้นพบคนใกล้เคียง",
+    "permissionDesc": "เพื่อค้นหาคนใกล้คุณ กรุณาอนุญาตการเข้าถึงตำแหน่ง",
+    "allow": "อนุญาตตำแหน่ง",
+    "notNow": "ไม่ใช่ตอนนี้",
+    "required": "จำเป็นต้องเข้าถึงตำแหน่งเพื่อค้นหาคนใกล้เคียง",
+    "sharingOff": "การแชร์ตำแหน่งปิดอยู่ เปิดใช้งานในการตั้งค่า",
+    "km": "กม. จากคุณ"
+  },
+  "nearby": {
+    "title": "คนใกล้เคียง",
+    "filters": "กรอง",
+    "radius": "ระยะทาง",
+    "gender": "เพศ",
+    "ageRange": "ช่วงอายุ",
+    "onlineOnly": "ออนไลน์เท่านั้น",
+    "noResults": "ไม่พบใคร ลองเพิ่มระยะทาง",
+    "startChat": "ส่งข้อความ",
+    "like": "ถูกใจ",
+    "viewProfile": "ดูโปรไฟล์"
+  },
+  "chat": {
+    "title": "ข้อความ",
+    "typeMessage": "พิมพ์ข้อความ...",
+    "send": "ส่ง",
+    "typing": "กำลังพิมพ์...",
+    "online": "ออนไลน์",
+    "offline": "ออฟไลน์",
+    "noConversations": "ยังไม่มีการสนทนา เริ่มคุยกับใครสักคน!",
+    "requestPhoto": "ขอดูรูปส่วนตัว",
+    "block": "บล็อกผู้ใช้",
+    "report": "รายงานผู้ใช้"
+  },
+  "globalChat": {
+    "title": "แชทสาธารณะ",
+    "channels": "ช่อง",
+    "general": "ทั่วไป",
+    "dating": "หาคู่",
+    "friendship": "มิตรภาพ",
+    "travel": "ท่องเที่ยว",
+    "gaming": "เกมส์",
+    "typeMessage": "ข้อความใน #{channel}",
+    "joinPrompt": "ร่วมสนทนา!"
+  },
+  "profile": {
+    "editProfile": "แก้ไขโปรไฟล์",
+    "bio": "เกี่ยวกับฉัน",
+    "interests": "ความสนใจ",
+    "languages": "ภาษา",
+    "photos": "รูปภาพ",
+    "privatePhotos": "รูปส่วนตัว",
+    "requestPhotos": "ขอดูรูปส่วนตัว",
+    "requestSent": "ส่งคำขอแล้ว",
+    "requestApproved": "ได้รับสิทธิ์เข้าถึงแล้ว",
+    "online": "ออนไลน์",
+    "lastSeen": "เห็นล่าสุด"
+  },
+  "notifications": {
+    "title": "การแจ้งเตือน",
+    "newMessage": "ส่งข้อความถึงคุณ",
+    "photoRequest": "ขอดูรูปส่วนตัวของคุณ",
+    "photoApproved": "อนุมัติคำขอรูปของคุณ",
+    "like": "ถูกใจโปรไฟล์ของคุณ",
+    "mention": "กล่าวถึงคุณใน",
+    "markAllRead": "อ่านทั้งหมด",
+    "empty": "ไม่มีการแจ้งเตือน"
+  },
+  "settings": {
+    "title": "การตั้งค่า",
+    "profile": "การตั้งค่าโปรไฟล์",
+    "privacy": "ความเป็นส่วนตัว",
+    "language": "ภาษา",
+    "notifications": "การแจ้งเตือน",
+    "shareLocation": "แชร์ตำแหน่งของฉัน",
+    "showOnlineStatus": "แสดงสถานะออนไลน์",
+    "showDistance": "แสดงระยะทาง",
+    "allowPhotoRequests": "อนุญาตคำขอรูปภาพ",
+    "allowDirectMessages": "อนุญาตข้อความตรง",
+    "darkMode": "โหมดมืด",
+    "english": "English",
+    "thai": "ภาษาไทย"
+  },
+  "safety": {
+    "block": "บล็อกผู้ใช้",
+    "blockConfirm": "คุณแน่ใจหรือไม่ที่จะบล็อกผู้ใช้นี้?",
+    "report": "รายงานผู้ใช้",
+    "reportReasons": {
+      "fake_profile": "โปรไฟล์ปลอม",
+      "spam": "สแปม",
+      "harassment": "การล่วงละเมิด",
+      "inappropriate": "เนื้อหาไม่เหมาะสม",
+      "other": "อื่นๆ"
+    },
+    "reportDescription": "รายละเอียดเพิ่มเติม (ไม่จำเป็น)",
+    "submit": "ส่งรายงาน",
+    "cancel": "ยกเลิก"
+  },
+  "common": {
+    "loading": "กำลังโหลด...",
+    "error": "เกิดข้อผิดพลาด",
+    "retry": "ลองอีกครั้ง",
+    "save": "บันทึก",
+    "cancel": "ยกเลิก",
+    "confirm": "ยืนยัน",
+    "delete": "ลบ",
+    "edit": "แก้ไข",
+    "close": "ปิด",
+    "back": "ย้อนกลับ",
+    "next": "ถัดไป",
+    "search": "ค้นหา"
+  }
+}

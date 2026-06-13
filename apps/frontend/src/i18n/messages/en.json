@@ -1,0 +1,155 @@
+{
+  "auth": {
+    "login": "Sign In",
+    "register": "Create Account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "nickname": "Nickname",
+    "gender": "Gender",
+    "interestedIn": "Interested In",
+    "birthDate": "Date of Birth",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember me",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "orContinueWith": "Or continue with",
+    "google": "Continue with Google",
+    "facebook": "Continue with Facebook",
+    "terms": "I agree to the Terms of Service and Privacy Policy",
+    "genderOptions": {
+      "male": "Male",
+      "female": "Female",
+      "non_binary": "Non-binary",
+      "other": "Other"
+    },
+    "interestedInOptions": {
+      "male": "Men",
+      "female": "Women",
+      "everyone": "Everyone"
+    }
+  },
+  "nav": {
+    "discover": "Discover",
+    "nearby": "Nearby",
+    "messages": "Messages",
+    "globalChat": "Global Chat",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Sign Out"
+  },
+  "location": {
+    "permissionTitle": "Discover People Nearby",
+    "permissionDesc": "To find people near you, please allow location access.",
+    "allow": "Allow Location",
+    "notNow": "Not Now",
+    "required": "Location access is required to find people nearby.",
+    "sharingOff": "Location sharing is off. Enable it in Settings.",
+    "km": "km away"
+  },
+  "nearby": {
+    "title": "Nearby People",
+    "filters": "Filters",
+    "radius": "Distance",
+    "gender": "Gender",
+    "ageRange": "Age Range",
+    "onlineOnly": "Online Only",
+    "noResults": "No one nearby. Try increasing your distance.",
+    "startChat": "Message",
+    "like": "Like",
+    "viewProfile": "View Profile"
+  },
+  "chat": {
+    "title": "Messages",
+    "typeMessage": "Type a message...",
+    "send": "Send",
+    "typing": "typing...",
+    "online": "Online",
+    "offline": "Offline",
+    "noConversations": "No conversations yet. Start chatting with someone!",
+    "requestPhoto": "Request Private Photos",
+    "block": "Block User",
+    "report": "Report User"
+  },
+  "globalChat": {
+    "title": "Global Chat",
+    "channels": "Channels",
+    "general": "General",
+    "dating": "Dating",
+    "friendship": "Friendship",
+    "travel": "Travel",
+    "gaming": "Gaming",
+    "typeMessage": "Message #{channel}",
+    "joinPrompt": "Join the conversation!"
+  },
+  "profile": {
+    "editProfile": "Edit Profile",
+    "bio": "About Me",
+    "interests": "Interests",
+    "languages": "Languages",
+    "photos": "Photos",
+    "privatePhotos": "Private Photos",
+    "requestPhotos": "Request Private Photos",
+    "requestSent": "Request Sent",
+    "requestApproved": "Access Granted",
+    "online": "Online",
+    "lastSeen": "Last seen"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "newMessage": "sent you a message",
+    "photoRequest": "requested your private photos",
+    "photoApproved": "approved your photo request",
+    "like": "liked your profile",
+    "mention": "mentioned you in",
+    "markAllRead": "Mark all as read",
+    "empty": "No notifications"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile Settings",
+    "privacy": "Privacy",
+    "language": "Language",
+    "notifications": "Notifications",
+    "shareLocation": "Share My Location",
+    "showOnlineStatus": "Show Online Status",
+    "showDistance": "Show Distance",
+    "allowPhotoRequests": "Allow Photo Requests",
+    "allowDirectMessages": "Allow Direct Messages",
+    "darkMode": "Dark Mode",
+    "english": "English",
+    "thai": "Thai"
+  },
+  "safety": {
+    "block": "Block User",
+    "blockConfirm": "Are you sure you want to block this user?",
+    "report": "Report User",
+    "reportReasons": {
+      "fake_profile": "Fake Profile",
+      "spam": "Spam",
+      "harassment": "Harassment",
+      "inappropriate": "Inappropriate Content",
+      "other": "Other"
+    },
+    "reportDescription": "Additional details (optional)",
+    "submit": "Submit Report",
+    "cancel": "Cancel"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search"
+  }
+}
