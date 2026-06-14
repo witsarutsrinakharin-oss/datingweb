@@ -1,6 +1,5 @@
 # docker compose -f docker-compose.yml -f docker-compose.dev.yml up
 # Exposes db + redis + minio ports directly for local development
-version: '3.9'
 
 services:
   db:

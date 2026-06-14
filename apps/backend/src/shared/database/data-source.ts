@@ -2,6 +2,7 @@ import { DataSource } from 'typeorm';
 import * as dotenv from 'dotenv';
 import { join } from 'path';
 
+// In development the .env lives 4 levels up (monorepo root); in Docker env vars are injected directly.
 dotenv.config({ path: join(__dirname, '../../../../.env') });
 
 export default new DataSource({
